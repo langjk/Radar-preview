@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+artifacts/__pycache__/
+artifacts/recordings/*
+!artifacts/recordings/.gitkeep
+data/captures/*.npz
+vendor/archives/*
+!vendor/archives/.gitkeep
+vendor/windows_upper_computer/*
+!vendor/windows_upper_computer/.gitkeep
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+ros2_ws/src/.git/
+*.pyc
